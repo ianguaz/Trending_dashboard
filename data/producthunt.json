@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "items": [
     {
       "name": "Alsona",
@@ -38,18 +38,6 @@
       ]
     },
     {
-      "name": "Empacer",
-      "desc": " The voice-first assistant for small and medium businesses",
-      "votes": 489,
-      "url": "https://www.producthunt.com/products/empacer/launches/empacer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/2fc66d97-4286-42ab-938c-8ef45ec6edb3.png?auto=format",
-      "topics": [
-        "Productivity",
-        "SaaS",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "Screen Studio 4.0",
       "desc": "Glass Loupe, Camera Cutout, Edit by Transcript, and more",
       "votes": 477,
@@ -64,7 +52,7 @@
     {
       "name": "RankSpot",
       "desc": "Pay-as-you-go SEO and AI Search execution layer for agents",
-      "votes": 472,
+      "votes": 473,
       "url": "https://www.producthunt.com/products/rankspot?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7debbc6a-20c7-4604-b33a-2da89b48ba2f.png?auto=format",
       "topics": [
@@ -76,7 +64,7 @@
     {
       "name": "Product Hunt MCP",
       "desc": "The community you trust in the assistant you use",
-      "votes": 471,
+      "votes": 470,
       "url": "https://www.producthunt.com/products/producthunt/launches/product-hunt-mcp-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4c5f80d7-e0ac-4e64-8960-164b95981148/72d50bc68623fd59e0ad381b8b3ccea25c438c79e354767eb52eb8371473bc25.jpeg?auto=format",
       "topics": [
@@ -99,7 +87,7 @@
     {
       "name": "TheBold",
       "desc": "Turn execution into meetings with investors",
-      "votes": 446,
+      "votes": 445,
       "url": "https://www.producthunt.com/products/thebold?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/6b79eba9-0b76-4326-8bd8-5465bca28056.png?auto=format",
       "topics": [
@@ -111,7 +99,7 @@
     {
       "name": "Creatify Max",
       "desc": "Your ad teammate, from strategy to creation to launch",
-      "votes": 440,
+      "votes": 439,
       "url": "https://www.producthunt.com/products/creatify?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f9452cac-f193-46bb-847a-91f1fd650628.vnd.microsoft.icon?auto=format",
       "topics": [
@@ -135,7 +123,7 @@
     {
       "name": "Hub",
       "desc": "Run 100 Claude Code or Codex sessions like 5",
-      "votes": 429,
+      "votes": 428,
       "url": "https://www.producthunt.com/products/hub-20?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/bb93b891-9106-4e73-a7f5-3b6c3d67a5b3.png?auto=format",
       "topics": [
@@ -148,12 +136,24 @@
       "name": "Rakazo",
       "desc": "The open source Grok Bot alternative you actually own",
       "votes": 421,
-      "url": "https://www.producthunt.com/products/rakazo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "url": "https://www.producthunt.com/products/rakazo/launches/rakazo-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/e55287d1-9b0f-4ac1-999b-f88b64bd0f28.png?auto=format",
       "topics": [
         "Android",
         "Productivity",
         "Open Source"
+      ]
+    },
+    {
+      "name": "Tobira Site Agent",
+      "desc": "Turn your website into an AI agent that sells to AI agents",
+      "votes": 420,
+      "url": "https://www.producthunt.com/products/tobira-ai/launches/tobira-site-agent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/cfffedd6-2cb9-41bc-bee6-ad9f9b44c486.gif?auto=format",
+      "topics": [
+        "Sales",
+        "Customer Communication",
+        "Artificial Intelligence"
       ]
     },
     {
@@ -169,21 +169,9 @@
       ]
     },
     {
-      "name": "Tobira Site Agent",
-      "desc": "Turn your website into an AI agent that sells to AI agents",
-      "votes": 419,
-      "url": "https://www.producthunt.com/products/tobira-ai/launches/tobira-site-agent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/cfffedd6-2cb9-41bc-bee6-ad9f9b44c486.gif?auto=format",
-      "topics": [
-        "Sales",
-        "Customer Communication",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "Letter Visitors",
       "desc": "See website visitors on your website itself",
-      "votes": 418,
+      "votes": 419,
       "url": "https://www.producthunt.com/products/visitors?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/22ce08b5-2542-43b5-bfeb-c1f777286e02/e94d096ce934bfef672b2468f913403532378e63bbc47ba26cf1b0c8213fe657.gif?auto=format",
       "topics": [
@@ -194,7 +182,7 @@
     {
       "name": "Glasshand",
       "desc": "Give your agent a real iPhone and Mac",
-      "votes": 412,
+      "votes": 411,
       "url": "https://www.producthunt.com/products/glasshand/launches/glasshand?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/4ba278c5-6784-4b41-b572-91f3ce348422.png?auto=format",
       "topics": [
@@ -218,7 +206,7 @@
     {
       "name": "AXL",
       "desc": "GTM copilot for AI product founders: 1,200+ actions via MCP",
-      "votes": 402,
+      "votes": 403,
       "url": "https://www.producthunt.com/products/axl-2/launches/axl-27e6ef30-42b0-46a6-a379-a3fcb659e6dd?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/a3cecee8-63bf-4f50-bccb-d87499847f14.png?auto=format",
       "topics": [
@@ -237,6 +225,18 @@
         "Productivity",
         "Developer Tools",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Teamily AI",
+      "desc": "Your personal agent, agent teams & people in one messenger",
+      "votes": 391,
+      "url": "https://www.producthunt.com/products/teamily-ai-human-ai-social-network/launches/teamily-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/74a5d73a-76f1-40de-aa9c-900ab49843c5.png?auto=format",
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Social Networking"
       ]
     }
   ]
