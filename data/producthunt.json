@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
       "name": "Alsona",
       "desc": "AI agents that turn buying signals into booked sales calls",
-      "votes": 593,
+      "votes": 594,
       "url": "https://www.producthunt.com/products/alsona/launches/alsona?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/c50aa249-8163-486f-84a1-9aaa96b4ec95.png?auto=format",
       "topics": [
@@ -14,21 +14,21 @@
       ]
     },
     {
-      "name": "Wanaka Studio",
-      "desc": "Make and publish 3D games with the first AI game engine",
-      "votes": 502,
-      "url": "https://www.producthunt.com/products/wanaka-studio/launches/wanaka-studio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/e046f162-a71f-463b-a770-e756983a9403.png?auto=format",
+      "name": "hiCreator",
+      "desc": "Turn a product link into a signed influencer campaign",
+      "votes": 490,
+      "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/4ca4dc18-0f0a-454c-b713-b76507296332.jpeg?auto=format",
       "topics": [
         "Artificial Intelligence",
-        "Games",
-        "No-Code"
+        "Marketing automation",
+        "Influencer marketing"
       ]
     },
     {
       "name": "Product Hunt MCP",
       "desc": "The community you trust in the assistant you use",
-      "votes": 478,
+      "votes": 483,
       "url": "https://www.producthunt.com/products/producthunt/launches/product-hunt-mcp-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4c5f80d7-e0ac-4e64-8960-164b95981148/72d50bc68623fd59e0ad381b8b3ccea25c438c79e354767eb52eb8371473bc25.jpeg?auto=format",
       "topics": [
@@ -40,7 +40,7 @@
     {
       "name": "RankSpot",
       "desc": "Pay-as-you-go SEO and AI Search execution layer for agents",
-      "votes": 474,
+      "votes": 476,
       "url": "https://www.producthunt.com/products/rankspot/launches/rankspot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7debbc6a-20c7-4604-b33a-2da89b48ba2f.png?auto=format",
       "topics": [
@@ -64,7 +64,7 @@
     {
       "name": "Hub",
       "desc": "Run 100 Claude Code or Codex sessions like 5",
-      "votes": 443,
+      "votes": 444,
       "url": "https://www.producthunt.com/products/hub-20?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/bb93b891-9106-4e73-a7f5-3b6c3d67a5b3.png?auto=format",
       "topics": [
@@ -88,7 +88,7 @@
     {
       "name": "Plurai Simulation",
       "desc": "A simulated world that makes your agent improve on every run",
-      "votes": 435,
+      "votes": 438,
       "url": "https://www.producthunt.com/products/plurai/launches/plurai-simulation?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/e87131be-1490-4ed2-a291-5f91da603996.png?auto=format",
       "topics": [
@@ -121,6 +121,18 @@
       ]
     },
     {
+      "name": "Tobira Site Agent",
+      "desc": "Turn your website into an AI agent that sells to AI agents",
+      "votes": 421,
+      "url": "https://www.producthunt.com/products/tobira-ai/launches/tobira-site-agent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/cfffedd6-2cb9-41bc-bee6-ad9f9b44c486.gif?auto=format",
+      "topics": [
+        "Sales",
+        "Customer Communication",
+        "Artificial Intelligence"
+      ]
+    },
+    {
       "name": "Rakazo",
       "desc": "The open source Grok Bot alternative you actually own",
       "votes": 420,
@@ -133,18 +145,6 @@
       ]
     },
     {
-      "name": "Tobira Site Agent",
-      "desc": "Turn your website into an AI agent that sells to AI agents",
-      "votes": 419,
-      "url": "https://www.producthunt.com/products/tobira-ai/launches/tobira-site-agent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/cfffedd6-2cb9-41bc-bee6-ad9f9b44c486.gif?auto=format",
-      "topics": [
-        "Sales",
-        "Customer Communication",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "Glasshand",
       "desc": "Give your agent a real iPhone and Mac",
       "votes": 415,
@@ -154,6 +154,18 @@
         "Productivity",
         "Artificial Intelligence",
         "Apple"
+      ]
+    },
+    {
+      "name": "Rook for Agent Assurance",
+      "desc": "Test your AI agents across workflows, tools and actions",
+      "votes": 410,
+      "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
+      "topics": [
+        "SaaS",
+        "Developer Tools",
+        "Artificial Intelligence"
       ]
     },
     {
@@ -205,6 +217,18 @@
       ]
     },
     {
+      "name": "Wellows 2.0",
+      "desc": "Get cited in ChatGPT and Google AI, and stay cited",
+      "votes": 372,
+      "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/12ad52a3-8dde-4c07-8a2a-00f9b332207f.gif?auto=format",
+      "topics": [
+        "Marketing",
+        "SEO",
+        "Artificial Intelligence"
+      ]
+    },
+    {
       "name": "Yoroll",
       "desc": "Build playable stories without a game engine",
       "votes": 370,
@@ -214,30 +238,6 @@
         "Artificial Intelligence",
         "Games",
         "No-Code"
-      ]
-    },
-    {
-      "name": "Rankhog",
-      "desc": "Get customers from Reddit on autopilot",
-      "votes": 366,
-      "url": "https://www.producthunt.com/products/rankhog?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b5eca185-268a-48d1-9cd4-a0d061891a10/bb44cb44f4b48ec1daccb69e7f364dd0d0a4f8895e69b015774c178fbdbc309d.png?auto=format",
-      "topics": [
-        "Marketing",
-        "Artificial Intelligence",
-        "reddit"
-      ]
-    },
-    {
-      "name": "Wellows 2.0",
-      "desc": "Get cited in ChatGPT and Google AI, and stay cited",
-      "votes": 361,
-      "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/12ad52a3-8dde-4c07-8a2a-00f9b332207f.gif?auto=format",
-      "topics": [
-        "Marketing",
-        "SEO",
-        "Artificial Intelligence"
       ]
     }
   ]
