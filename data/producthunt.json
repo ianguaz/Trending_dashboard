@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "items": [
     {
       "name": "Alsona",
       "desc": "AI agents that turn buying signals into booked sales calls",
-      "votes": 594,
+      "votes": 595,
       "url": "https://www.producthunt.com/products/alsona/launches/alsona?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/c50aa249-8163-486f-84a1-9aaa96b4ec95.png?auto=format",
       "topics": [
@@ -16,7 +16,7 @@
     {
       "name": "hiCreator",
       "desc": "Turn a product link into a signed influencer campaign",
-      "votes": 517,
+      "votes": 520,
       "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/4ca4dc18-0f0a-454c-b713-b76507296332.jpeg?auto=format",
       "topics": [
@@ -40,7 +40,7 @@
     {
       "name": "RankSpot",
       "desc": "Pay-as-you-go SEO and AI Search execution layer for agents",
-      "votes": 475,
+      "votes": 476,
       "url": "https://www.producthunt.com/products/rankspot/launches/rankspot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7debbc6a-20c7-4604-b33a-2da89b48ba2f.png?auto=format",
       "topics": [
@@ -52,7 +52,7 @@
     {
       "name": "Hub",
       "desc": "Run 100 Claude Code or Codex sessions like 5",
-      "votes": 449,
+      "votes": 448,
       "url": "https://www.producthunt.com/products/hub-20?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/bb93b891-9106-4e73-a7f5-3b6c3d67a5b3.png?auto=format",
       "topics": [
@@ -76,7 +76,7 @@
     {
       "name": "Creatify Max",
       "desc": "Your ad teammate, from strategy to creation to launch",
-      "votes": 443,
+      "votes": 442,
       "url": "https://www.producthunt.com/products/creatify/launches/creatify-max?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f9452cac-f193-46bb-847a-91f1fd650628.vnd.microsoft.icon?auto=format",
       "topics": [
@@ -88,7 +88,7 @@
     {
       "name": "Plurai Simulation",
       "desc": "A simulated world that makes your agent improve on every run",
-      "votes": 438,
+      "votes": 439,
       "url": "https://www.producthunt.com/products/plurai/launches/plurai-simulation?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/e87131be-1490-4ed2-a291-5f91da603996.png?auto=format",
       "topics": [
@@ -100,7 +100,7 @@
     {
       "name": "Letter Visitors",
       "desc": "See website visitors on your website itself",
-      "votes": 430,
+      "votes": 431,
       "url": "https://www.producthunt.com/products/visitors?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/22ce08b5-2542-43b5-bfeb-c1f777286e02/e94d096ce934bfef672b2468f913403532378e63bbc47ba26cf1b0c8213fe657.gif?auto=format",
       "topics": [
@@ -121,33 +121,9 @@
       ]
     },
     {
-      "name": "Rook for Agent Assurance",
-      "desc": "Test your AI agents across workflows, tools and actions",
-      "votes": 423,
-      "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
-      "topics": [
-        "SaaS",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ]
-    },
-    {
-      "name": "Tobira Site Agent",
-      "desc": "Turn your website into an AI agent that sells to AI agents",
-      "votes": 421,
-      "url": "https://www.producthunt.com/products/tobira-ai/launches/tobira-site-agent?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/cfffedd6-2cb9-41bc-bee6-ad9f9b44c486.gif?auto=format",
-      "topics": [
-        "Sales",
-        "Customer Communication",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "Rakazo",
       "desc": "The open source Grok Bot alternative you actually own",
-      "votes": 421,
+      "votes": 422,
       "url": "https://www.producthunt.com/products/rakazo/launches/rakazo-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/e55287d1-9b0f-4ac1-999b-f88b64bd0f28.png?auto=format",
       "topics": [
@@ -157,21 +133,21 @@
       ]
     },
     {
-      "name": "AXL",
-      "desc": "GTM copilot for AI product founders: 1,200+ actions via MCP",
-      "votes": 407,
-      "url": "https://www.producthunt.com/products/axl-2/launches/axl-27e6ef30-42b0-46a6-a379-a3fcb659e6dd?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/a3cecee8-63bf-4f50-bccb-d87499847f14.png?auto=format",
+      "name": "Rook for Agent Assurance",
+      "desc": "Test your AI agents across workflows, tools and actions",
+      "votes": 419,
+      "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
       "topics": [
-        "Sales",
-        "Marketing",
+        "SaaS",
+        "Developer Tools",
         "Artificial Intelligence"
       ]
     },
     {
       "name": "S.Space",
       "desc": "Your team and everyone's AI agents, in one workspace",
-      "votes": 403,
+      "votes": 402,
       "url": "https://www.producthunt.com/products/s-space/launches/s-space?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/2862be57-c51b-45fc-8618-6e62c9ca35cb.jpeg?auto=format",
       "topics": [
@@ -183,7 +159,7 @@
     {
       "name": "SoduWork",
       "desc": "AI that works for every role",
-      "votes": 397,
+      "votes": 398,
       "url": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
       "topics": [
@@ -193,9 +169,21 @@
       ]
     },
     {
+      "name": "AXL",
+      "desc": "GTM copilot for AI product founders: 1,200+ actions via MCP",
+      "votes": 396,
+      "url": "https://www.producthunt.com/products/axl-2/launches/axl-27e6ef30-42b0-46a6-a379-a3fcb659e6dd?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/a3cecee8-63bf-4f50-bccb-d87499847f14.png?auto=format",
+      "topics": [
+        "Sales",
+        "Marketing",
+        "Artificial Intelligence"
+      ]
+    },
+    {
       "name": "Dageno AI 2.0",
       "desc": "See why AI recommends your competitors instead of you",
-      "votes": 393,
+      "votes": 390,
       "url": "https://www.producthunt.com/products/agent-powered-geo-by-dageno/launches/dageno-ai-2-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/ad3802d6-94f8-4ddc-b7c7-e7377f816cf2.png?auto=format",
       "topics": [
@@ -207,7 +195,7 @@
     {
       "name": "TestSprite 4.0",
       "desc": "Fix one thing, break another? This agent checks it all",
-      "votes": 389,
+      "votes": 388,
       "url": "https://www.producthunt.com/products/testsprite/launches/testsprite-4-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/9279be6d-64f3-4c05-b0a9-6c9ac0f5f814.gif?auto=format",
       "topics": [
@@ -219,7 +207,7 @@
     {
       "name": "Wellows 2.0",
       "desc": "Get cited in ChatGPT and Google AI, and stay cited",
-      "votes": 379,
+      "votes": 378,
       "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/12ad52a3-8dde-4c07-8a2a-00f9b332207f.gif?auto=format",
       "topics": [
@@ -231,12 +219,24 @@
     {
       "name": "finerd split",
       "desc": "An AI agent for splitting expenses in your group chat",
-      "votes": 374,
+      "votes": 375,
       "url": "https://www.producthunt.com/products/finerd-split?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/0299ccd7-0964-4471-8a02-74020c579fd0.png?auto=format",
       "topics": [
         "Productivity",
         "Personal Finance"
+      ]
+    },
+    {
+      "name": "Rankhog",
+      "desc": "Get customers from Reddit on autopilot",
+      "votes": 369,
+      "url": "https://www.producthunt.com/products/rankhog/launches/rankhog?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b5eca185-268a-48d1-9cd4-a0d061891a10/bb44cb44f4b48ec1daccb69e7f364dd0d0a4f8895e69b015774c178fbdbc309d.png?auto=format",
+      "topics": [
+        "Marketing",
+        "Artificial Intelligence",
+        "reddit"
       ]
     }
   ]
