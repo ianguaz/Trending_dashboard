@@ -1,10 +1,22 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
+    {
+      "name": "Buffy by Freebuff",
+      "desc": "Your 100% free, unlimited personal AI assistant",
+      "votes": 552,
+      "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Vibe coding"
+      ]
+    },
     {
       "name": "hiCreator",
       "desc": "Turn a product link into a signed influencer campaign",
-      "votes": 546,
+      "votes": 549,
       "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/4ca4dc18-0f0a-454c-b713-b76507296332.jpeg?auto=format",
       "topics": [
@@ -14,15 +26,15 @@
       ]
     },
     {
-      "name": "Buffy by Freebuff",
-      "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 526,
-      "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
+      "name": "Bond",
+      "desc": "The AI manager for your work",
+      "votes": 532,
+      "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
       "topics": [
+        "Email",
         "Productivity",
-        "Artificial Intelligence",
-        "Vibe coding"
+        "Artificial Intelligence"
       ]
     },
     {
@@ -47,6 +59,18 @@
         "Open Source",
         "Developer Tools",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Kilo Desktop",
+      "desc": "Run coding agents side by side in one window",
+      "votes": 448,
+      "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Developer Tools"
       ]
     },
     {
@@ -99,7 +123,7 @@
     {
       "name": "Rook for Agent Assurance",
       "desc": "Test your AI agents across workflows, tools and actions",
-      "votes": 429,
+      "votes": 433,
       "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
       "topics": [
@@ -145,9 +169,19 @@
       ]
     },
     {
+      "name": "Solid",
+      "desc": "Autonomymaxxing your business.",
+      "votes": 398,
+      "url": "https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
+      "topics": [
+        "YouTube"
+      ]
+    },
+    {
       "name": "SoduWork",
       "desc": "AI that works for every role",
-      "votes": 396,
+      "votes": 397,
       "url": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
       "topics": [
@@ -157,19 +191,9 @@
       ]
     },
     {
-      "name": "Solid",
-      "desc": "Autonomymaxxing your business.",
-      "votes": 395,
-      "url": "https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
-      "topics": [
-        "YouTube"
-      ]
-    },
-    {
       "name": "TestSprite 4.0",
       "desc": "Fix one thing, break another? This agent checks it all",
-      "votes": 389,
+      "votes": 388,
       "url": "https://www.producthunt.com/products/testsprite/launches/testsprite-4-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/9279be6d-64f3-4c05-b0a9-6c9ac0f5f814.gif?auto=format",
       "topics": [
@@ -191,33 +215,9 @@
       ]
     },
     {
-      "name": "Voice Cursor",
-      "desc": "Speak to your computer. It handles the rest",
-      "votes": 370,
-      "url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/a77092fe-ac84-4027-bf53-7d18528d498a.png?auto=format",
-      "topics": [
-        "Productivity",
-        "Writing",
-        "Artificial Intelligence"
-      ]
-    },
-    {
-      "name": "Rankhog",
-      "desc": "Get customers from Reddit on autopilot",
-      "votes": 369,
-      "url": "https://www.producthunt.com/products/rankhog/launches/rankhog?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b5eca185-268a-48d1-9cd4-a0d061891a10/bb44cb44f4b48ec1daccb69e7f364dd0d0a4f8895e69b015774c178fbdbc309d.png?auto=format",
-      "topics": [
-        "Marketing",
-        "Artificial Intelligence",
-        "reddit"
-      ]
-    },
-    {
       "name": "Mira",
       "desc": "The agent workspace for builders who can't stop shipping",
-      "votes": 369,
+      "votes": 374,
       "url": "https://www.producthunt.com/products/mirasim?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/005b42d1-6f96-4392-aaec-6826ef8287be.png?auto=format",
       "topics": [
@@ -227,14 +227,14 @@
       ]
     },
     {
-      "name": "Wellows 2.0",
-      "desc": "Get cited in ChatGPT and Google AI, and stay cited",
-      "votes": 362,
-      "url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/12ad52a3-8dde-4c07-8a2a-00f9b332207f.gif?auto=format",
+      "name": "Voice Cursor",
+      "desc": "Speak to your computer. It handles the rest",
+      "votes": 370,
+      "url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/a77092fe-ac84-4027-bf53-7d18528d498a.png?auto=format",
       "topics": [
-        "Marketing",
-        "SEO",
+        "Productivity",
+        "Writing",
         "Artificial Intelligence"
       ]
     }
