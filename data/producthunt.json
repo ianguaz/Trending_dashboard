@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "items": [
     {
       "name": "Buffy by Freebuff",
       "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 552,
+      "votes": 574,
       "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
       "topics": [
@@ -14,27 +14,27 @@
       ]
     },
     {
-      "name": "hiCreator",
-      "desc": "Turn a product link into a signed influencer campaign",
-      "votes": 549,
-      "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/4ca4dc18-0f0a-454c-b713-b76507296332.jpeg?auto=format",
-      "topics": [
-        "Artificial Intelligence",
-        "Marketing automation",
-        "Influencer marketing"
-      ]
-    },
-    {
       "name": "Bond",
       "desc": "The AI manager for your work",
-      "votes": 532,
+      "votes": 552,
       "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
       "topics": [
         "Email",
         "Productivity",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "hiCreator",
+      "desc": "Turn a product link into a signed influencer campaign",
+      "votes": 551,
+      "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/4ca4dc18-0f0a-454c-b713-b76507296332.jpeg?auto=format",
+      "topics": [
+        "Artificial Intelligence",
+        "Marketing automation",
+        "Influencer marketing"
       ]
     },
     {
@@ -52,7 +52,7 @@
     {
       "name": "Hub",
       "desc": "Run 100 Claude Code or Codex sessions like 5",
-      "votes": 454,
+      "votes": 455,
       "url": "https://www.producthunt.com/products/hub-20/launches/hub-d3d2bb55-5f42-4355-98fe-d7e0b636a030?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/bb93b891-9106-4e73-a7f5-3b6c3d67a5b3.png?auto=format",
       "topics": [
@@ -64,7 +64,7 @@
     {
       "name": "Kilo Desktop",
       "desc": "Run coding agents side by side in one window",
-      "votes": 448,
+      "votes": 451,
       "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
       "topics": [
@@ -98,13 +98,13 @@
       ]
     },
     {
-      "name": "Plurai Simulation",
-      "desc": "A simulated world that makes your agent improve on every run",
-      "votes": 441,
-      "url": "https://www.producthunt.com/products/plurai/launches/plurai-simulation?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/e87131be-1490-4ed2-a291-5f91da603996.png?auto=format",
+      "name": "Rook for Agent Assurance",
+      "desc": "Test your AI agents across workflows, tools and actions",
+      "votes": 433,
+      "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
       "topics": [
-        "API",
+        "SaaS",
         "Developer Tools",
         "Artificial Intelligence"
       ]
@@ -118,18 +118,6 @@
       "topics": [
         "Marketing",
         "Developer Tools"
-      ]
-    },
-    {
-      "name": "Rook for Agent Assurance",
-      "desc": "Test your AI agents across workflows, tools and actions",
-      "votes": 433,
-      "url": "https://www.producthunt.com/products/lambdatest?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
-      "topics": [
-        "SaaS",
-        "Developer Tools",
-        "Artificial Intelligence"
       ]
     },
     {
@@ -147,7 +135,7 @@
     {
       "name": "Rakazo",
       "desc": "The open source Grok Bot alternative you actually own",
-      "votes": 422,
+      "votes": 423,
       "url": "https://www.producthunt.com/products/rakazo/launches/rakazo-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/e55287d1-9b0f-4ac1-999b-f88b64bd0f28.png?auto=format",
       "topics": [
@@ -169,6 +157,18 @@
       ]
     },
     {
+      "name": "SoduWork",
+      "desc": "AI that works for every role",
+      "votes": 398,
+      "url": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
+      "topics": [
+        "Productivity",
+        "Open Source",
+        "Artificial Intelligence"
+      ]
+    },
+    {
       "name": "Solid",
       "desc": "Autonomymaxxing your business.",
       "votes": 398,
@@ -179,27 +179,27 @@
       ]
     },
     {
-      "name": "SoduWork",
-      "desc": "AI that works for every role",
-      "votes": 397,
-      "url": "https://www.producthunt.com/products/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
-      "topics": [
-        "Productivity",
-        "Open Source",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "TestSprite 4.0",
       "desc": "Fix one thing, break another? This agent checks it all",
-      "votes": 388,
+      "votes": 389,
       "url": "https://www.producthunt.com/products/testsprite/launches/testsprite-4-0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/9279be6d-64f3-4c05-b0a9-6c9ac0f5f814.gif?auto=format",
       "topics": [
         "Software Engineering",
         "Developer Tools",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Claude Duet",
+      "desc": "Proactive AI agent for work",
+      "votes": 382,
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
+      "topics": [
+        "Messaging",
+        "Artificial Intelligence",
+        "Bots"
       ]
     },
     {
