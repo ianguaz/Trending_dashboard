@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
     {
       "name": "Buffy by Freebuff",
       "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 574,
+      "votes": 594,
       "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
       "topics": [
@@ -16,7 +16,7 @@
     {
       "name": "Bond",
       "desc": "The AI manager for your work",
-      "votes": 552,
+      "votes": 559,
       "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
       "topics": [
@@ -28,7 +28,7 @@
     {
       "name": "hiCreator",
       "desc": "Turn a product link into a signed influencer campaign",
-      "votes": 551,
+      "votes": 552,
       "url": "https://www.producthunt.com/products/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/4ca4dc18-0f0a-454c-b713-b76507296332.jpeg?auto=format",
       "topics": [
@@ -40,7 +40,7 @@
     {
       "name": "RankSpot",
       "desc": "Pay-as-you-go SEO and AI Search execution layer for agents",
-      "votes": 476,
+      "votes": 478,
       "url": "https://www.producthunt.com/products/rankspot/launches/rankspot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7debbc6a-20c7-4604-b33a-2da89b48ba2f.png?auto=format",
       "topics": [
@@ -64,7 +64,7 @@
     {
       "name": "Kilo Desktop",
       "desc": "Run coding agents side by side in one window",
-      "votes": 451,
+      "votes": 454,
       "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
       "topics": [
@@ -88,13 +88,24 @@
     {
       "name": "Creatify Max",
       "desc": "Your ad teammate, from strategy to creation to launch",
-      "votes": 442,
+      "votes": 443,
       "url": "https://www.producthunt.com/products/creatify/launches/creatify-max?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f9452cac-f193-46bb-847a-91f1fd650628.vnd.microsoft.icon?auto=format",
       "topics": [
         "Social Media",
         "Marketing",
         "Advertising"
+      ]
+    },
+    {
+      "name": "Letter Visitors",
+      "desc": "See website visitors on your website itself",
+      "votes": 433,
+      "url": "https://www.producthunt.com/products/visitors/launches/letter-visitors?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/22ce08b5-2542-43b5-bfeb-c1f777286e02/e94d096ce934bfef672b2468f913403532378e63bbc47ba26cf1b0c8213fe657.gif?auto=format",
+      "topics": [
+        "Marketing",
+        "Developer Tools"
       ]
     },
     {
@@ -110,32 +121,9 @@
       ]
     },
     {
-      "name": "Letter Visitors",
-      "desc": "See website visitors on your website itself",
-      "votes": 433,
-      "url": "https://www.producthunt.com/products/visitors/launches/letter-visitors?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/22ce08b5-2542-43b5-bfeb-c1f777286e02/e94d096ce934bfef672b2468f913403532378e63bbc47ba26cf1b0c8213fe657.gif?auto=format",
-      "topics": [
-        "Marketing",
-        "Developer Tools"
-      ]
-    },
-    {
-      "name": "Templify AI",
-      "desc": "Powerful content editor for people who aren’t editors",
-      "votes": 425,
-      "url": "https://www.producthunt.com/products/templify/launches/templify-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/4996300d-d205-4910-af18-dc367d1ef079.webp?auto=format",
-      "topics": [
-        "Social Media",
-        "Photography",
-        "Photo & Video"
-      ]
-    },
-    {
       "name": "Rakazo",
       "desc": "The open source Grok Bot alternative you actually own",
-      "votes": 423,
+      "votes": 422,
       "url": "https://www.producthunt.com/products/rakazo/launches/rakazo-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/e55287d1-9b0f-4ac1-999b-f88b64bd0f28.png?auto=format",
       "topics": [
@@ -147,13 +135,23 @@
     {
       "name": "S.Space",
       "desc": "Your team and everyone's AI agents, in one workspace",
-      "votes": 402,
+      "votes": 404,
       "url": "https://www.producthunt.com/products/s-space/launches/s-space?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/2862be57-c51b-45fc-8618-6e62c9ca35cb.jpeg?auto=format",
       "topics": [
         "Productivity",
         "Developer Tools",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Solid",
+      "desc": "Autonomymaxxing your business.",
+      "votes": 399,
+      "url": "https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
+      "topics": [
+        "YouTube"
       ]
     },
     {
@@ -169,13 +167,15 @@
       ]
     },
     {
-      "name": "Solid",
-      "desc": "Autonomymaxxing your business.",
-      "votes": 398,
-      "url": "https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
+      "name": "Claude Duet",
+      "desc": "Proactive AI agent for work",
+      "votes": 396,
+      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
       "topics": [
-        "YouTube"
+        "Messaging",
+        "Artificial Intelligence",
+        "Bots"
       ]
     },
     {
@@ -188,18 +188,6 @@
         "Software Engineering",
         "Developer Tools",
         "Artificial Intelligence"
-      ]
-    },
-    {
-      "name": "Claude Duet",
-      "desc": "Proactive AI agent for work",
-      "votes": 382,
-      "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
-      "topics": [
-        "Messaging",
-        "Artificial Intelligence",
-        "Bots"
       ]
     },
     {
@@ -229,13 +217,25 @@
     {
       "name": "Voice Cursor",
       "desc": "Speak to your computer. It handles the rest",
-      "votes": 370,
-      "url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "votes": 371,
+      "url": "https://www.producthunt.com/products/voice-cursor/launches/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/a77092fe-ac84-4027-bf53-7d18528d498a.png?auto=format",
       "topics": [
         "Productivity",
         "Writing",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Rankhog",
+      "desc": "Get customers from Reddit on autopilot",
+      "votes": 370,
+      "url": "https://www.producthunt.com/products/rankhog/launches/rankhog?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/b5eca185-268a-48d1-9cd4-a0d061891a10/bb44cb44f4b48ec1daccb69e7f364dd0d0a4f8895e69b015774c178fbdbc309d.png?auto=format",
+      "topics": [
+        "Marketing",
+        "Artificial Intelligence",
+        "reddit"
       ]
     }
   ]
