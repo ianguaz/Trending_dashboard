@@ -1,101 +1,109 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
+    {
+      "name": "heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": "104768",
+      "today": "1,514 stars today",
+      "language": "TypeScript",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
     {
       "name": "mksglu/context-mode",
       "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "stars": "38992",
-      "today": "1,067 stars today",
+      "stars": "40485",
+      "today": "1,527 stars today",
       "language": "JavaScript",
       "url": "https://github.com/mksglu/context-mode"
     },
     {
-      "name": "DietrichGebert/ponytail",
-      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": "211888",
-      "today": "1,323 stars today",
-      "language": "JavaScript",
-      "url": "https://github.com/DietrichGebert/ponytail"
+      "name": "abhinavxd/libredesk",
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars": "5076",
+      "today": "768 stars today",
+      "language": "Go",
+      "url": "https://github.com/abhinavxd/libredesk"
     },
     {
-      "name": "cloudflare/security-audit-skill",
-      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": "86999",
-      "today": "835 stars today",
-      "language": "JavaScript",
-      "url": "https://github.com/cloudflare/security-audit-skill"
+      "name": "horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "stars": "13108",
+      "today": "85 stars today",
+      "language": "Rust",
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "name": "openai/skills",
+      "desc": "Skills Catalog for Codex",
+      "stars": "29953",
+      "today": "95 stars today",
+      "language": "Python",
+      "url": "https://github.com/openai/skills"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "stars": "80133",
+      "today": "496 stars today",
+      "language": "Python",
+      "url": "https://github.com/Alishahryar1/free-claude-code"
     },
     {
       "name": "twobirdsfly/Hentai-Park",
       "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "stars": "11557",
-      "today": "1,651 stars today",
+      "stars": "15537",
+      "today": "3,377 stars today",
       "language": "TypeScript",
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
-      "name": "koala73/worldmonitor",
-      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "stars": "94130",
-      "today": "606 stars today",
-      "language": "TypeScript",
-      "url": "https://github.com/koala73/worldmonitor"
-    },
-    {
-      "name": "KeygraphHQ/shannon",
-      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "stars": "53372",
-      "today": "78 stars today",
-      "language": "TypeScript",
-      "url": "https://github.com/KeygraphHQ/shannon"
-    },
-    {
       "name": "AlexsJones/llmfit",
       "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "stars": "40169",
-      "today": "193 stars today",
+      "stars": "40840",
+      "today": "547 stars today",
       "language": "Rust",
       "url": "https://github.com/AlexsJones/llmfit"
     },
     {
+      "name": "KeygraphHQ/shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": "54168",
+      "today": "673 stars today",
+      "language": "TypeScript",
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
       "name": "NousResearch/hermes-agent",
       "desc": "The agent that grows with you",
-      "stars": "271641",
-      "today": "579 stars today",
+      "stars": "272397",
+      "today": "671 stars today",
       "language": "Python",
       "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
-      "name": "shiyu-coder/Kronos",
-      "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "stars": "49049",
-      "today": "65 stars today",
-      "language": "Python",
-      "url": "https://github.com/shiyu-coder/Kronos"
+      "name": "qbittorrent/qBittorrent",
+      "desc": "qBittorrent BitTorrent client",
+      "stars": "42660",
+      "today": "45 stars today",
+      "language": "C++",
+      "url": "https://github.com/qbittorrent/qBittorrent"
     },
     {
-      "name": "MervinPraison/PraisonAI",
-      "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "stars": "10273",
-      "today": "27 stars today",
-      "language": "Python",
-      "url": "https://github.com/MervinPraison/PraisonAI"
-    },
-    {
-      "name": "antoniaci/blackbird",
-      "desc": "An OSINT tool to search for accounts by username and email in social networks.",
-      "stars": "10828",
+      "name": "openai/openai-cookbook",
+      "desc": "Examples and guides for using the OpenAI API",
+      "stars": "78202",
       "today": "61 stars today",
-      "language": "Python",
-      "url": "https://github.com/antoniaci/blackbird"
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/openai/openai-cookbook"
     },
     {
-      "name": "abhinavxd/libredesk",
-      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "stars": "4158",
-      "today": "247 stars today",
-      "language": "Go",
-      "url": "https://github.com/abhinavxd/libredesk"
+      "name": "Genymobile/scrcpy",
+      "desc": "Display and control your Android device",
+      "stars": "157924",
+      "today": "174 stars today",
+      "language": "C",
+      "url": "https://github.com/Genymobile/scrcpy"
     }
   ]
 }
