@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "items": [
     {
       "name": "Buffy by Freebuff",
       "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 677,
+      "votes": 679,
       "url": "https://www.producthunt.com/products/freebuff-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
       "topics": [
@@ -28,7 +28,7 @@
     {
       "name": "LayerPx",
       "desc": "From messy ideas to a plan tree for solo or team work",
-      "votes": 566,
+      "votes": 579,
       "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format",
       "topics": [
@@ -64,13 +64,25 @@
     {
       "name": "Hub",
       "desc": "Run 100 Claude Code or Codex sessions like 5",
-      "votes": 456,
+      "votes": 455,
       "url": "https://www.producthunt.com/products/hub-20/launches/hub-d3d2bb55-5f42-4355-98fe-d7e0b636a030?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/bb93b891-9106-4e73-a7f5-3b6c3d67a5b3.png?auto=format",
       "topics": [
         "Open Source",
         "Developer Tools",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Ateve",
+      "desc": "Search built for AI Agents for a fraction of the cost of Exa",
+      "votes": 439,
+      "url": "https://www.producthunt.com/products/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format",
+      "topics": [
+        "API",
+        "Artificial Intelligence",
+        "Search"
       ]
     },
     {
@@ -85,9 +97,21 @@
       ]
     },
     {
+      "name": "PixVerse V7",
+      "desc": "A flagship AI video model for fast, precise production",
+      "votes": 436,
+      "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/d366b0c0-55ef-4cad-9934-1d0b058bf67b.png?auto=format",
+      "topics": [
+        "Developer Tools",
+        "Artificial Intelligence",
+        "Games"
+      ]
+    },
+    {
       "name": "own.page 2.0",
       "desc": "Paste one link. AI builds your bento link in bio",
-      "votes": 436,
+      "votes": 435,
       "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=format",
       "topics": [
@@ -109,18 +133,6 @@
       ]
     },
     {
-      "name": "Ateve",
-      "desc": "Search built for AI Agents for a fraction of the cost of Exa",
-      "votes": 433,
-      "url": "https://www.producthunt.com/products/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format",
-      "topics": [
-        "API",
-        "Artificial Intelligence",
-        "Search"
-      ]
-    },
-    {
       "name": "Claude Duet",
       "desc": "Proactive AI agent for work",
       "votes": 419,
@@ -130,18 +142,6 @@
         "Messaging",
         "Artificial Intelligence",
         "Bots"
-      ]
-    },
-    {
-      "name": "PixVerse V7",
-      "desc": "A flagship AI video model for fast, precise production",
-      "votes": 412,
-      "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/d366b0c0-55ef-4cad-9934-1d0b058bf67b.png?auto=format",
-      "topics": [
-        "Developer Tools",
-        "Artificial Intelligence",
-        "Games"
       ]
     },
     {
@@ -159,7 +159,7 @@
     {
       "name": "Solid",
       "desc": "Autonomymaxxing your business.",
-      "votes": 400,
+      "votes": 401,
       "url": "https://www.producthunt.com/products/solid-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
       "topics": [
@@ -193,7 +193,7 @@
     {
       "name": "G-MOS",
       "desc": "Create self-updating ad creatives from your product feed",
-      "votes": 375,
+      "votes": 376,
       "url": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/2938e206-c2c2-4434-8869-e29ac90bdd24.gif?auto=format",
       "topics": [
