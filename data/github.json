@@ -2,92 +2,108 @@
   "date": "2026-12-18",
   "items": [
     {
-      "name": "openai/plugins",
-      "desc": "OpenAI Plugins",
-      "stars": "11091",
-      "today": "1,238 stars today",
-      "language": "JavaScript",
-      "url": "https://github.com/openai/plugins"
-    },
-    {
       "name": "mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": "350697",
-      "today": "1,341 stars today",
+      "stars": "351636",
+      "today": "1,242 stars today",
       "language": "Shell",
       "url": "https://github.com/mattpocock/skills"
     },
     {
-      "name": "shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": "72337",
-      "today": "1,270 stars today",
-      "language": "HTML",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      "name": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": "3476",
+      "today": "812 stars today",
+      "language": "TypeScript",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "name": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "stars": "11832",
+      "today": "1,117 stars today",
+      "language": "JavaScript",
+      "url": "https://github.com/openai/plugins"
+    },
+    {
+      "name": "php/php-src",
+      "desc": "The PHP Interpreter",
+      "stars": "41950",
+      "today": "17 stars today",
+      "language": "C",
+      "url": "https://github.com/php/php-src"
     },
     {
       "name": "google-gemini/gemini-skills",
       "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": "5871",
-      "today": "242 stars today",
+      "stars": "6392",
+      "today": "711 stars today",
       "language": "Python",
       "url": "https://github.com/google-gemini/gemini-skills"
     },
     {
-      "name": "danieldaeschle/rusty-teams",
-      "desc": "A fast, native Microsoft Teams chat client.",
-      "stars": "3014",
-      "today": "669 stars today",
-      "language": "Rust",
-      "url": "https://github.com/danieldaeschle/rusty-teams"
-    },
-    {
-      "name": "gofiber/fiber",
-      "desc": "⚡️ Express inspired web framework written in Go",
-      "stars": "40929",
-      "today": "388 stars today",
-      "language": "Go",
-      "url": "https://github.com/gofiber/fiber"
-    },
-    {
       "name": "commaai/openpilot",
       "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "stars": "65209",
-      "today": "264 stars today",
+      "stars": "65670",
+      "today": "715 stars today",
       "language": "Python",
       "url": "https://github.com/commaai/openpilot"
     },
     {
-      "name": "aquasecurity/trivy",
-      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "stars": "40767",
-      "today": "366 stars today",
-      "language": "Go",
-      "url": "https://github.com/aquasecurity/trivy"
-    },
-    {
-      "name": "Zaneris/passenger",
-      "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "stars": "2131",
-      "today": "388 stars today",
-      "language": "C#",
-      "url": "https://github.com/Zaneris/passenger"
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": "19006",
-      "today": "1,432 stars today",
-      "language": "Python",
-      "url": "https://github.com/BitterSecurity/Decepticon"
+      "name": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": "73173",
+      "today": "1,179 stars today",
+      "language": "HTML",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
     },
     {
       "name": "obra/superpowers",
       "desc": "An agentic skills framework & software development methodology that works.",
-      "stars": "339697",
-      "today": "576 stars today",
+      "stars": "340195",
+      "today": "715 stars today",
       "language": "Shell",
       "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data & AI",
+      "stars": "3833",
+      "today": "137 stars today",
+      "language": "Java",
+      "url": "https://github.com/unitycatalog/unitycatalog"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": "10322",
+      "today": "16 stars today",
+      "language": "Rust",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": "41006",
+      "today": "320 stars today",
+      "language": "Go",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars": "3474",
+      "today": "136 stars today",
+      "language": "Python",
+      "url": "https://github.com/vllm-project/vllm-ascend"
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "stars": "3699",
+      "today": "37 stars today",
+      "language": "Python",
+      "url": "https://github.com/NVIDIA/physicsnemo"
     }
   ]
 }
