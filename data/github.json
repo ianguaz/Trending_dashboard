@@ -2,108 +2,116 @@
   "date": "2026-12-19",
   "items": [
     {
-      "name": "mattpocock/skills",
-      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": "351914",
-      "today": "1,242 stars today",
-      "language": "Shell",
-      "url": "https://github.com/mattpocock/skills"
+      "name": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": "2429",
+      "today": "329 stars today",
+      "language": "Python",
+      "url": "https://github.com/google/GNM"
     },
     {
       "name": "Leonxlnx/cinetic",
       "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": "3824",
-      "today": "768 stars today",
+      "stars": "4716",
+      "today": "1,319 stars today",
       "language": "TypeScript",
       "url": "https://github.com/Leonxlnx/cinetic"
     },
     {
-      "name": "openai/plugins",
-      "desc": "OpenAI Plugins",
-      "stars": "11934",
-      "today": "1,117 stars today",
-      "language": "JavaScript",
-      "url": "https://github.com/openai/plugins"
-    },
-    {
-      "name": "php/php-src",
-      "desc": "The PHP Interpreter",
-      "stars": "41971",
-      "today": "41 stars today",
-      "language": "C",
-      "url": "https://github.com/php/php-src"
-    },
-    {
-      "name": "google-gemini/gemini-skills",
-      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": "6516",
-      "today": "711 stars today",
+      "name": "sickn33/agentic-awesome-skills",
+      "desc": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": "51866",
+      "today": "83 stars today",
       "language": "Python",
-      "url": "https://github.com/google-gemini/gemini-skills"
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": "311",
+      "today": "12 stars today",
+      "language": "JavaScript",
+      "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    {
+      "name": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "352655",
+      "today": "1,170 stars today",
+      "language": "Shell",
+      "url": "https://github.com/mattpocock/skills"
     },
     {
       "name": "commaai/openpilot",
       "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "stars": "65776",
-      "today": "715 stars today",
+      "stars": "66026",
+      "today": "383 stars today",
       "language": "Python",
       "url": "https://github.com/commaai/openpilot"
     },
     {
-      "name": "shanraisshan/claude-code-best-practice",
-      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": "73388",
-      "today": "1,179 stars today",
-      "language": "HTML",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice"
-    },
-    {
-      "name": "obra/superpowers",
-      "desc": "An agentic skills framework & software development methodology that works.",
-      "stars": "340360",
-      "today": "715 stars today",
-      "language": "Shell",
-      "url": "https://github.com/obra/superpowers"
-    },
-    {
-      "name": "unitycatalog/unitycatalog",
-      "desc": "Open, Multi-modal Catalog for Data & AI",
-      "stars": "3914",
-      "today": "112 stars today",
-      "language": "Java",
-      "url": "https://github.com/unitycatalog/unitycatalog"
-    },
-    {
       "name": "fastrepl/anarlog",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": "10472",
-      "today": "16 stars today",
+      "stars": "10860",
+      "today": "598 stars today",
       "language": "Rust",
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
-      "name": "aquasecurity/trivy",
-      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "stars": "41060",
-      "today": "320 stars today",
-      "language": "Go",
-      "url": "https://github.com/aquasecurity/trivy"
-    },
-    {
-      "name": "vllm-project/vllm-ascend",
-      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "stars": "3499",
-      "today": "30 stars today",
-      "language": "Python",
-      "url": "https://github.com/vllm-project/vllm-ascend"
-    },
-    {
       "name": "NVIDIA/physicsnemo",
       "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "stars": "3781",
-      "today": "37 stars today",
+      "stars": "3977",
+      "today": "305 stars today",
       "language": "Python",
       "url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    {
+      "name": "antirez/ds4",
+      "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "stars": "24772",
+      "today": "75 stars today",
+      "language": "C",
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "stars": "15461",
+      "today": "654 stars today",
+      "language": "Python",
+      "url": "https://github.com/0x4m4/hexstrike-ai"
+    },
+    {
+      "name": "seemoo-lab/openhaystack",
+      "desc": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "stars": "14767",
+      "today": "245 stars today",
+      "language": "Swift",
+      "url": "https://github.com/seemoo-lab/openhaystack"
+    },
+    {
+      "name": "immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "stars": "122003",
+      "today": "197 stars today",
+      "language": "TypeScript",
+      "url": "https://github.com/immich-app/immich"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": "6856",
+      "today": "464 stars today",
+      "language": "Python",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": "40380",
+      "today": "62 stars today",
+      "language": "Python",
+      "url": "https://github.com/HKUDS/Vibe-Trading"
     }
   ]
 }
