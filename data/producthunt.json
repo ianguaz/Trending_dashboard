@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
       "name": "Buffy by Freebuff",
@@ -16,7 +16,7 @@
     {
       "name": "LayerPx",
       "desc": "From messy ideas to a plan tree for solo or team work",
-      "votes": 666,
+      "votes": 667,
       "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format",
       "topics": [
@@ -76,7 +76,7 @@
     {
       "name": "Ateve",
       "desc": "Search built for AI Agents for a fraction of the cost of Exa",
-      "votes": 469,
+      "votes": 470,
       "url": "https://www.producthunt.com/products/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format",
       "topics": [
@@ -123,7 +123,7 @@
     {
       "name": "own.page 2.0",
       "desc": "Paste one link. AI builds your bento link in bio",
-      "votes": 436,
+      "votes": 437,
       "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=format",
       "topics": [
@@ -159,7 +159,7 @@
     {
       "name": "Agentcall",
       "desc": "Your AI agents join meetings and speak 90+ languages",
-      "votes": 422,
+      "votes": 424,
       "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/c39ab1cf-40e3-4dd1-85cf-e76bafdee052.gif?auto=format",
       "topics": [
@@ -191,6 +191,18 @@
       ]
     },
     {
+      "name": "Inflow AI",
+      "desc": "Bring AI to every text field for context aware output",
+      "votes": 386,
+      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "OpenAI Day"
+      ]
+    },
+    {
       "name": "G-MOS",
       "desc": "Create self-updating ad creatives from your product feed",
       "votes": 383,
@@ -200,18 +212,6 @@
         "Advertising",
         "E-Commerce",
         "Marketing automation"
-      ]
-    },
-    {
-      "name": "Inflow AI",
-      "desc": "Bring AI to every text field for context aware output",
-      "votes": 382,
-      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
-      "topics": [
-        "Productivity",
-        "Artificial Intelligence",
-        "OpenAI Day"
       ]
     },
     {
