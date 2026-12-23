@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "name": "Buffy by Freebuff",
@@ -28,7 +28,7 @@
     {
       "name": "Bond",
       "desc": "The AI manager for your work",
-      "votes": 587,
+      "votes": 586,
       "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
       "topics": [
@@ -64,7 +64,7 @@
     {
       "name": "Kilo Desktop",
       "desc": "Run coding agents side by side in one window",
-      "votes": 478,
+      "votes": 477,
       "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
       "topics": [
@@ -98,18 +98,6 @@
       ]
     },
     {
-      "name": "Revolte 2.0",
-      "desc": "Your always-on software factory. You approve what ships.",
-      "votes": 440,
-      "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format",
-      "topics": [
-        "Software Engineering",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "own.page 2.0",
       "desc": "Paste one link. AI builds your bento link in bio",
       "votes": 439,
@@ -119,6 +107,18 @@
         "Productivity",
         "Website Builder",
         "No-Code"
+      ]
+    },
+    {
+      "name": "Revolte 2.0",
+      "desc": "Your always-on software factory. You approve what ships.",
+      "votes": 438,
+      "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format",
+      "topics": [
+        "Software Engineering",
+        "Developer Tools",
+        "Artificial Intelligence"
       ]
     },
     {
