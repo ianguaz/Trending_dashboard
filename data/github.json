@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": "169425",
+      "stars": "169823",
       "today": "1,267 stars today",
       "language": "Python",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -12,7 +12,7 @@
     {
       "name": "google-gemini/demolab",
       "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "stars": "9103",
+      "stars": "9289",
       "today": "550 stars today",
       "language": "JavaScript",
       "url": "https://github.com/google-gemini/demolab"
@@ -20,7 +20,7 @@
     {
       "name": "google/skills",
       "desc": "Agent Skills for Google products and technologies",
-      "stars": "27277",
+      "stars": "27379",
       "today": "265 stars today",
       "language": "Python",
       "url": "https://github.com/google/skills"
@@ -28,7 +28,7 @@
     {
       "name": "NVIDIA/NOCA",
       "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "stars": "11898",
+      "stars": "12164",
       "today": "1,654 stars today",
       "language": "Python",
       "url": "https://github.com/NVIDIA/NOCA"
@@ -36,7 +36,7 @@
     {
       "name": "earendil-works/pi",
       "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": "129245",
+      "stars": "129358",
       "today": "424 stars today",
       "language": "TypeScript",
       "url": "https://github.com/earendil-works/pi"
@@ -44,15 +44,15 @@
     {
       "name": "stablyai/orca",
       "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": "210124",
-      "today": "3,007 stars today",
+      "stars": "210560",
+      "today": "3,015 stars today",
       "language": "TypeScript",
       "url": "https://github.com/stablyai/orca"
     },
     {
       "name": "kalil0321/reverse-api-engineer",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": "9502",
+      "stars": "9816",
       "today": "851 stars today",
       "language": "Python",
       "url": "https://github.com/kalil0321/reverse-api-engineer"
@@ -60,7 +60,7 @@
     {
       "name": "f/prompts.chat",
       "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": "180859",
+      "stars": "181031",
       "today": "146 stars today",
       "language": "MDX",
       "url": "https://github.com/f/prompts.chat"
@@ -68,7 +68,7 @@
     {
       "name": "hacksider/Deep-Live-Cam",
       "desc": "real time face swap and one-click video deepfake with only a single image",
-      "stars": "101674",
+      "stars": "101831",
       "today": "447 stars today",
       "language": "Python",
       "url": "https://github.com/hacksider/Deep-Live-Cam"
@@ -76,7 +76,7 @@
     {
       "name": "alibaba/open-code-review",
       "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "stars": "60683",
+      "stars": "60802",
       "today": "440 stars today",
       "language": "Go",
       "url": "https://github.com/alibaba/open-code-review"
@@ -84,7 +84,7 @@
     {
       "name": "BerriAI/litellm",
       "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "stars": "65709",
+      "stars": "65760",
       "today": "80 stars today",
       "language": "Python",
       "url": "https://github.com/BerriAI/litellm"
@@ -92,7 +92,7 @@
     {
       "name": "fastrepl/anarlog",
       "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": "13982",
+      "stars": "14100",
       "today": "378 stars today",
       "language": "Rust",
       "url": "https://github.com/fastrepl/anarlog"
@@ -100,7 +100,7 @@
     {
       "name": "anthropics/skills",
       "desc": "Public repository for Agent Skills",
-      "stars": "211617",
+      "stars": "211806",
       "today": "417 stars today",
       "language": "Python",
       "url": "https://github.com/anthropics/skills"
@@ -108,7 +108,7 @@
     {
       "name": "pingdotgg/t3code",
       "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "stars": "110535",
+      "stars": "110837",
       "today": "1,050 stars today",
       "language": "TypeScript",
       "url": "https://github.com/pingdotgg/t3code"
@@ -116,7 +116,7 @@
     {
       "name": "anthropics/sandbox-runtime",
       "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "stars": "8207",
+      "stars": "8315",
       "today": "429 stars today",
       "language": "TypeScript",
       "url": "https://github.com/anthropics/sandbox-runtime"
@@ -124,7 +124,7 @@
     {
       "name": "pydantic/monty",
       "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "stars": "9776",
+      "stars": "9824",
       "today": "124 stars today",
       "language": "Rust",
       "url": "https://github.com/pydantic/monty"
@@ -132,7 +132,7 @@
     {
       "name": "Thysrael/Horizon",
       "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "stars": "16655",
+      "stars": "16853",
       "today": "360 stars today",
       "language": "Python",
       "url": "https://github.com/Thysrael/Horizon"
@@ -140,7 +140,7 @@
     {
       "name": "x119/OpenIHU",
       "desc": "Take control of your Volvo.",
-      "stars": "194",
+      "stars": "216",
       "today": "37 stars today",
       "language": "Python",
       "url": "https://github.com/x119/OpenIHU"
