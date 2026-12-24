@@ -4,7 +4,7 @@
     {
       "name": "Buffy by Freebuff",
       "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 708,
+      "votes": 712,
       "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
       "topics": [
@@ -16,7 +16,7 @@
     {
       "name": "LayerPx",
       "desc": "From messy ideas to a plan tree for solo or team work",
-      "votes": 684,
+      "votes": 687,
       "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format",
       "topics": [
@@ -29,7 +29,7 @@
       "name": "Bond",
       "desc": "The AI manager for your work",
       "votes": 586,
-      "url": "https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "url": "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
       "topics": [
         "Email",
@@ -52,7 +52,7 @@
     {
       "name": "PixVerse V7",
       "desc": "A flagship AI video model for fast, precise production",
-      "votes": 514,
+      "votes": 515,
       "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/d366b0c0-55ef-4cad-9934-1d0b058bf67b.png?auto=format",
       "topics": [
@@ -65,7 +65,7 @@
       "name": "Kilo Desktop",
       "desc": "Run coding agents side by side in one window",
       "votes": 477,
-      "url": "https://www.producthunt.com/products/kilocode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "url": "https://www.producthunt.com/products/kilocode/launches/kilo-desktop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
       "topics": [
         "Productivity",
@@ -100,7 +100,7 @@
     {
       "name": "own.page 2.0",
       "desc": "Paste one link. AI builds your bento link in bio",
-      "votes": 439,
+      "votes": 438,
       "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=format",
       "topics": [
@@ -112,7 +112,7 @@
     {
       "name": "Revolte 2.0",
       "desc": "Your always-on software factory. You approve what ships.",
-      "votes": 438,
+      "votes": 437,
       "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format",
       "topics": [
@@ -124,13 +124,25 @@
     {
       "name": "Claude Duet",
       "desc": "Proactive AI agent for work",
-      "votes": 430,
+      "votes": 431,
       "url": "https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
       "topics": [
         "Messaging",
         "Artificial Intelligence",
         "Bots"
+      ]
+    },
+    {
+      "name": "Agentcall",
+      "desc": "Your AI agents join meetings and speak 90+ languages",
+      "votes": 430,
+      "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/c39ab1cf-40e3-4dd1-85cf-e76bafdee052.gif?auto=format",
+      "topics": [
+        "Meetings",
+        "Developer Tools",
+        "Artificial Intelligence"
       ]
     },
     {
@@ -146,15 +158,13 @@
       ]
     },
     {
-      "name": "Agentcall",
-      "desc": "Your AI agents join meetings and speak 90+ languages",
-      "votes": 427,
-      "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/c39ab1cf-40e3-4dd1-85cf-e76bafdee052.gif?auto=format",
+      "name": "Solid",
+      "desc": "Autonomymaxxing your business.",
+      "votes": 400,
+      "url": "https://www.producthunt.com/products/solid-3/launches/solid-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
       "topics": [
-        "Meetings",
-        "Developer Tools",
-        "Artificial Intelligence"
+        "YouTube"
       ]
     },
     {
@@ -170,19 +180,9 @@
       ]
     },
     {
-      "name": "Solid",
-      "desc": "Autonomymaxxing your business.",
-      "votes": 398,
-      "url": "https://www.producthunt.com/products/solid-3/launches/solid-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
-      "topics": [
-        "YouTube"
-      ]
-    },
-    {
       "name": "Inflow AI",
       "desc": "Bring AI to every text field for context aware output",
-      "votes": 386,
+      "votes": 388,
       "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
       "topics": [
@@ -206,7 +206,7 @@
     {
       "name": "Obvious",
       "desc": "Build your dream software factory",
-      "votes": 382,
+      "votes": 381,
       "url": "https://www.producthunt.com/products/obvious/launches/obvious?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/863e7c8e-1df7-4ed1-adce-0aeef3681ab4.jpeg?auto=format",
       "topics": [
