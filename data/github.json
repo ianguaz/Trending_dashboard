@@ -1,10 +1,18 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
+    {
+      "name": "Thysrael/Horizon",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "stars": "17883",
+      "today": "1,026 stars today",
+      "language": "Python",
+      "url": "https://github.com/Thysrael/Horizon"
+    },
     {
       "name": "ccch1mneyyy/dsh-Go",
       "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "stars": "76954",
+      "stars": "77476",
       "today": "2,386 stars today",
       "language": "Dart",
       "url": "https://github.com/ccch1mneyyy/dsh-Go"
@@ -12,7 +20,7 @@
     {
       "name": "google-gemini/demolab",
       "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "stars": "9917",
+      "stars": "10104",
       "today": "882 stars today",
       "language": "JavaScript",
       "url": "https://github.com/google-gemini/demolab"
@@ -20,7 +28,7 @@
     {
       "name": "alibaba/open-code-review",
       "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "stars": "61132",
+      "stars": "61226",
       "today": "455 stars today",
       "language": "Go",
       "url": "https://github.com/alibaba/open-code-review"
@@ -28,7 +36,7 @@
     {
       "name": "mlflow/mlflow",
       "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "stars": "30183",
+      "stars": "30271",
       "today": "95 stars today",
       "language": "Python",
       "url": "https://github.com/mlflow/mlflow"
@@ -36,7 +44,7 @@
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": "171295",
+      "stars": "171600",
       "today": "1,963 stars today",
       "language": "Python",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -44,7 +52,7 @@
     {
       "name": "kalil0321/reverse-api-engineer",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": "11001",
+      "stars": "11344",
       "today": "1,522 stars today",
       "language": "Python",
       "url": "https://github.com/kalil0321/reverse-api-engineer"
@@ -52,7 +60,7 @@
     {
       "name": "Gamer92000/echo-dot-assist",
       "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "stars": "3586",
+      "stars": "3701",
       "today": "293 stars today",
       "language": "C",
       "url": "https://github.com/Gamer92000/echo-dot-assist"
@@ -60,7 +68,7 @@
     {
       "name": "ccch1mneyyy/dsh-TUI",
       "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-      "stars": "9558",
+      "stars": "9624",
       "today": "55 stars today",
       "language": "TypeScript",
       "url": "https://github.com/ccch1mneyyy/dsh-TUI"
@@ -68,7 +76,7 @@
     {
       "name": "pydantic/monty",
       "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "stars": "10087",
+      "stars": "10171",
       "today": "281 stars today",
       "language": "Rust",
       "url": "https://github.com/pydantic/monty"
@@ -76,7 +84,7 @@
     {
       "name": "armanlife/arman-vpn-client",
       "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "stars": "2269",
+      "stars": "2431",
       "today": "396 stars today",
       "language": "Go",
       "url": "https://github.com/armanlife/arman-vpn-client"
@@ -84,7 +92,7 @@
     {
       "name": "thesysdev/openui",
       "desc": "The Open Standard for Generative UI",
-      "stars": "25637",
+      "stars": "25880",
       "today": "301 stars today",
       "language": "TypeScript",
       "url": "https://github.com/thesysdev/openui"
@@ -92,7 +100,7 @@
     {
       "name": "BerriAI/litellm",
       "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "stars": "65966",
+      "stars": "66017",
       "today": "267 stars today",
       "language": "Python",
       "url": "https://github.com/BerriAI/litellm"
@@ -100,7 +108,7 @@
     {
       "name": "0x0funky/agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": "7265",
+      "stars": "7349",
       "today": "127 stars today",
       "language": "Python",
       "url": "https://github.com/0x0funky/agent-sprite-forge"
@@ -108,7 +116,7 @@
     {
       "name": "pingdotgg/t3code",
       "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "stars": "111795",
+      "stars": "112085",
       "today": "1,283 stars today",
       "language": "TypeScript",
       "url": "https://github.com/pingdotgg/t3code"

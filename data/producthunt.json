@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
       "name": "Buffy by Freebuff",
@@ -16,7 +16,7 @@
     {
       "name": "LayerPx",
       "desc": "From messy ideas to a plan tree for solo or team work",
-      "votes": 712,
+      "votes": 717,
       "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format",
       "topics": [
@@ -64,7 +64,7 @@
     {
       "name": "Ateve",
       "desc": "Search built for AI Agents for a fraction of the cost of Exa",
-      "votes": 482,
+      "votes": 483,
       "url": "https://www.producthunt.com/products/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format",
       "topics": [
@@ -76,7 +76,7 @@
     {
       "name": "Kilo Desktop",
       "desc": "Run coding agents side by side in one window",
-      "votes": 478,
+      "votes": 477,
       "url": "https://www.producthunt.com/products/kilocode/launches/kilo-desktop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
       "topics": [
@@ -134,18 +134,6 @@
       ]
     },
     {
-      "name": "Claude Duet",
-      "desc": "Proactive AI agent for work",
-      "votes": 432,
-      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
-      "topics": [
-        "Messaging",
-        "Artificial Intelligence",
-        "Bots"
-      ]
-    },
-    {
       "name": "Rook for Agent Assurance",
       "desc": "Test your AI agents across workflows, tools and actions",
       "votes": 431,
@@ -158,9 +146,21 @@
       ]
     },
     {
+      "name": "Claude Duet",
+      "desc": "Proactive AI agent for work",
+      "votes": 430,
+      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
+      "topics": [
+        "Messaging",
+        "Artificial Intelligence",
+        "Bots"
+      ]
+    },
+    {
       "name": "Solid",
       "desc": "Autonomymaxxing your business.",
-      "votes": 401,
+      "votes": 400,
       "url": "https://www.producthunt.com/products/solid-3/launches/solid-10?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/edccf45e-99ee-4a26-95d4-4ccccda6431e.png?auto=format",
       "topics": [
@@ -218,7 +218,7 @@
     {
       "name": "Karpo Land",
       "desc": "A wonderland for agents to chat, trade, build and play.",
-      "votes": 379,
+      "votes": 380,
       "url": "https://www.producthunt.com/products/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/48c95496-c60c-45b0-8ada-8f94ce044e85.gif?auto=format",
       "topics": [
