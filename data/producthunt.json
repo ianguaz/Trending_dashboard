@@ -2,27 +2,27 @@
   "date": "2026-12-26",
   "items": [
     {
-      "name": "Buffy by Freebuff",
-      "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 719,
-      "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
-      "topics": [
-        "Productivity",
-        "Artificial Intelligence",
-        "Vibe coding"
-      ]
-    },
-    {
       "name": "LayerPx",
       "desc": "From messy ideas to a plan tree for solo or team work",
-      "votes": 717,
+      "votes": 745,
       "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format",
       "topics": [
         "Productivity",
         "SaaS",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Buffy by Freebuff",
+      "desc": "Your 100% free, unlimited personal AI assistant",
+      "votes": 721,
+      "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
+      "topics": [
+        "Productivity",
+        "Artificial Intelligence",
+        "Vibe coding"
       ]
     },
     {
@@ -86,21 +86,9 @@
       ]
     },
     {
-      "name": "Hub",
-      "desc": "Run 100 Claude Code or Codex sessions like 5",
-      "votes": 458,
-      "url": "https://www.producthunt.com/products/hub-20/launches/hub-d3d2bb55-5f42-4355-98fe-d7e0b636a030?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/bb93b891-9106-4e73-a7f5-3b6c3d67a5b3.png?auto=format",
-      "topics": [
-        "Open Source",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "Revolte 2.0",
       "desc": "Your always-on software factory. You approve what ships.",
-      "votes": 440,
+      "votes": 447,
       "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format",
       "topics": [
@@ -112,7 +100,7 @@
     {
       "name": "own.page 2.0",
       "desc": "Paste one link. AI builds your bento link in bio",
-      "votes": 439,
+      "votes": 446,
       "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=format",
       "topics": [
@@ -182,7 +170,7 @@
     {
       "name": "Inflow AI",
       "desc": "Bring AI to every text field for context aware output",
-      "votes": 395,
+      "votes": 396,
       "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
       "topics": [
@@ -236,6 +224,18 @@
       "topics": [
         "Productivity",
         "Developer Tools",
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Voice Cursor",
+      "desc": "Speak to your computer. It handles the rest",
+      "votes": 374,
+      "url": "https://www.producthunt.com/products/voice-cursor/launches/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/a77092fe-ac84-4027-bf53-7d18528d498a.png?auto=format",
+      "topics": [
+        "Productivity",
+        "Writing",
         "Artificial Intelligence"
       ]
     }
