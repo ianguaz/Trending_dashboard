@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
       "name": "LayerPx",
       "desc": "From messy ideas to a plan tree for solo or team work",
-      "votes": 763,
+      "votes": 766,
       "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format",
       "topics": [
@@ -16,7 +16,7 @@
     {
       "name": "Buffy by Freebuff",
       "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 724,
+      "votes": 726,
       "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
       "topics": [
@@ -52,7 +52,7 @@
     {
       "name": "PixVerse V7",
       "desc": "A flagship AI video model for fast, precise production",
-      "votes": 519,
+      "votes": 520,
       "url": "https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/d366b0c0-55ef-4cad-9934-1d0b058bf67b.png?auto=format",
       "topics": [
@@ -100,7 +100,7 @@
     {
       "name": "own.page 2.0",
       "desc": "Paste one link. AI builds your bento link in bio",
-      "votes": 446,
+      "votes": 448,
       "url": "https://www.producthunt.com/products/own-page?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/395d97e7-f223-4e6c-97f6-74311ef41334.png?auto=format",
       "topics": [
@@ -146,15 +146,15 @@
       ]
     },
     {
-      "name": "SoduWork",
-      "desc": "AI that works for every role",
-      "votes": 399,
-      "url": "https://www.producthunt.com/products/soduwork/launches/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
+      "name": "Inflow AI",
+      "desc": "Bring AI to every text field for context aware output",
+      "votes": 402,
+      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
       "topics": [
         "Productivity",
-        "Open Source",
-        "Artificial Intelligence"
+        "Artificial Intelligence",
+        "OpenAI Day"
       ]
     },
     {
@@ -168,15 +168,15 @@
       ]
     },
     {
-      "name": "Inflow AI",
-      "desc": "Bring AI to every text field for context aware output",
-      "votes": 396,
-      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
+      "name": "SoduWork",
+      "desc": "AI that works for every role",
+      "votes": 399,
+      "url": "https://www.producthunt.com/products/soduwork/launches/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
       "topics": [
         "Productivity",
-        "Artificial Intelligence",
-        "OpenAI Day"
+        "Open Source",
+        "Artificial Intelligence"
       ]
     },
     {
