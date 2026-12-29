@@ -1,85 +1,93 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
       "name": "0x0funky/agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": "10437",
-      "today": "1,490 stars today",
+      "stars": "12492",
+      "today": "2,028 stars today",
       "language": "Python",
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
+      "name": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "stars": "29696",
+      "today": "2,514 stars today",
+      "language": "Python",
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
       "name": "Thysrael/Horizon",
       "desc": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "stars": "22412",
-      "today": "1,851 stars today",
+      "stars": "23468",
+      "today": "1,223 stars today",
       "language": "Python",
       "url": "https://github.com/Thysrael/Horizon"
     },
     {
       "name": "thisnick/agent-wechat",
       "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "stars": "3330",
-      "today": "873 stars today",
+      "stars": "4969",
+      "today": "1,875 stars today",
       "language": "Rust",
       "url": "https://github.com/thisnick/agent-wechat"
     },
     {
-      "name": "BitterSecurity/Decepticon",
-      "desc": "Autonomous Hacking Agent for Red Team",
-      "stars": "27550",
-      "today": "1,547 stars today",
-      "language": "Python",
-      "url": "https://github.com/BitterSecurity/Decepticon"
-    },
-    {
-      "name": "NVIDIA/warp",
-      "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "stars": "8566",
-      "today": "680 stars today",
-      "language": "Python",
-      "url": "https://github.com/NVIDIA/warp"
-    },
-    {
-      "name": "lusor-ai/lusor",
-      "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "stars": "2421",
-      "today": "922 stars today",
+      "name": "shinyobjectz/raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "stars": "7331",
+      "today": "222 stars today",
       "language": "TypeScript",
-      "url": "https://github.com/lusor-ai/lusor"
+      "url": "https://github.com/shinyobjectz/raea"
     },
     {
-      "name": "google/or-tools",
-      "desc": "Google's Operations Research tools:",
-      "stars": "16411",
-      "today": "604 stars today",
-      "language": "C++",
-      "url": "https://github.com/google/or-tools"
+      "name": "infiniflow/ragflow",
+      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "stars": "96495",
+      "today": "273 stars today",
+      "language": "Go",
+      "url": "https://github.com/infiniflow/ragflow"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": "128351",
-      "today": "2,228 stars today",
+      "stars": "129861",
+      "today": "1,682 stars today",
       "language": "Python",
       "url": "https://github.com/Panniantong/Agent-Reach"
     },
     {
-      "name": "opendatalab/MinerU",
-      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": "88080",
-      "today": "1,076 stars today",
-      "language": "Python",
-      "url": "https://github.com/opendatalab/MinerU"
+      "name": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": "360399",
+      "today": "1,073 stars today",
+      "language": "Shell",
+      "url": "https://github.com/mattpocock/skills"
     },
     {
-      "name": "sergebulaev/linkedin-skills",
-      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": "8721",
-      "today": "911 stars today",
+      "name": "pbakaus/impeccable",
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars": "132683",
+      "today": "528 stars today",
+      "language": "Rust",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "name": "HeyPuter/everything",
+      "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "stars": "16818",
+      "today": "865 stars today",
+      "language": "JavaScript",
+      "url": "https://github.com/HeyPuter/everything"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "stars": "277273",
+      "today": "365 stars today",
       "language": "Python",
-      "url": "https://github.com/sergebulaev/linkedin-skills"
+      "url": "https://github.com/NousResearch/hermes-agent"
     }
   ]
 }

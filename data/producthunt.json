@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "items": [
     {
       "name": "LayerPx",
       "desc": "From messy ideas to a plan tree for solo or team work",
-      "votes": 775,
+      "votes": 777,
       "url": "https://www.producthunt.com/products/layer-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format",
       "topics": [
@@ -16,7 +16,7 @@
     {
       "name": "Buffy by Freebuff",
       "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 730,
+      "votes": 731,
       "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
       "topics": [
@@ -40,7 +40,7 @@
     {
       "name": "hiCreator",
       "desc": "Turn a product link into a signed influencer campaign",
-      "votes": 569,
+      "votes": 570,
       "url": "https://www.producthunt.com/products/hicreator/launches/hicreator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/4ca4dc18-0f0a-454c-b713-b76507296332.jpeg?auto=format",
       "topics": [
@@ -112,13 +112,37 @@
     {
       "name": "Agentcall",
       "desc": "Your AI agents join meetings and speak 90+ languages",
-      "votes": 436,
+      "votes": 439,
       "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/c39ab1cf-40e3-4dd1-85cf-e76bafdee052.gif?auto=format",
       "topics": [
         "Meetings",
         "Developer Tools",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Shop Honestly",
+      "desc": "Honest reviews from social media, right where you shop",
+      "votes": 436,
+      "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/d869e36b-0fc6-4fa7-8f2e-49ab67d506ad.png?auto=format",
+      "topics": [
+        "Chrome Extensions",
+        "E-Commerce",
+        "Shopping"
+      ]
+    },
+    {
+      "name": "Claude Duet",
+      "desc": "Proactive AI agent for work",
+      "votes": 431,
+      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
+      "topics": [
+        "Messaging",
+        "Artificial Intelligence",
+        "Bots"
       ]
     },
     {
@@ -134,33 +158,9 @@
       ]
     },
     {
-      "name": "Claude Duet",
-      "desc": "Proactive AI agent for work",
-      "votes": 430,
-      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
-      "topics": [
-        "Messaging",
-        "Artificial Intelligence",
-        "Bots"
-      ]
-    },
-    {
-      "name": "Shop Honestly",
-      "desc": "Honest reviews from social media, right where you shop",
-      "votes": 405,
-      "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/d869e36b-0fc6-4fa7-8f2e-49ab67d506ad.png?auto=format",
-      "topics": [
-        "Chrome Extensions",
-        "E-Commerce",
-        "Shopping"
-      ]
-    },
-    {
       "name": "Inflow AI",
       "desc": "Bring AI to every text field for context aware output",
-      "votes": 401,
+      "votes": 403,
       "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
       "topics": [
@@ -194,7 +194,7 @@
     {
       "name": "G-MOS",
       "desc": "Create self-updating ad creatives from your product feed",
-      "votes": 390,
+      "votes": 391,
       "url": "https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/2938e206-c2c2-4434-8869-e29ac90bdd24.gif?auto=format",
       "topics": [
@@ -219,7 +219,7 @@
       "name": "Karpo Land",
       "desc": "A wonderland for agents to chat, trade, build and play.",
       "votes": 380,
-      "url": "https://www.producthunt.com/products/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "url": "https://www.producthunt.com/products/karpo-land/launches/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/48c95496-c60c-45b0-8ada-8f94ce044e85.gif?auto=format",
       "topics": [
         "Social Network",
