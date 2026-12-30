@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
       "name": "LayerPx",
@@ -134,18 +134,6 @@
       ]
     },
     {
-      "name": "Claude Duet",
-      "desc": "Proactive AI agent for work",
-      "votes": 431,
-      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
-      "topics": [
-        "Messaging",
-        "Artificial Intelligence",
-        "Bots"
-      ]
-    },
-    {
       "name": "Rook for Agent Assurance",
       "desc": "Test your AI agents across workflows, tools and actions",
       "votes": 431,
@@ -155,6 +143,18 @@
         "SaaS",
         "Developer Tools",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Claude Duet",
+      "desc": "Proactive AI agent for work",
+      "votes": 431,
+      "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
+      "topics": [
+        "Messaging",
+        "Artificial Intelligence",
+        "Bots"
       ]
     },
     {
