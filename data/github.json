@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
       "name": "0x0funky/agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": "15662",
+      "stars": "15879",
       "today": "1,251 stars today",
       "language": "Python",
       "url": "https://github.com/0x0funky/agent-sprite-forge"
@@ -12,7 +12,7 @@
     {
       "name": "mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": "363297",
+      "stars": "363520",
       "today": "1,482 stars today",
       "language": "Shell",
       "url": "https://github.com/mattpocock/skills"
@@ -20,7 +20,7 @@
     {
       "name": "KeygraphHQ/shannon",
       "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "stars": "55836",
+      "stars": "55949",
       "today": "178 stars today",
       "language": "TypeScript",
       "url": "https://github.com/KeygraphHQ/shannon"
@@ -28,7 +28,7 @@
     {
       "name": "opendatalab/MinerU",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": "90338",
+      "stars": "90500",
       "today": "971 stars today",
       "language": "Python",
       "url": "https://github.com/opendatalab/MinerU"
@@ -36,7 +36,7 @@
     {
       "name": "soxoj/maigret",
       "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "stars": "42722",
+      "stars": "42858",
       "today": "134 stars today",
       "language": "Python",
       "url": "https://github.com/soxoj/maigret"
@@ -44,7 +44,7 @@
     {
       "name": "firecrawl/firecrawl",
       "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": "227060",
+      "stars": "227273",
       "today": "1,192 stars today",
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl"
@@ -52,7 +52,7 @@
     {
       "name": "shinyobjectz/raea",
       "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "stars": "9174",
+      "stars": "9438",
       "today": "430 stars today",
       "language": "TypeScript",
       "url": "https://github.com/shinyobjectz/raea"
@@ -60,7 +60,7 @@
     {
       "name": "hatchet-dev/hatchet",
       "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "stars": "8663",
+      "stars": "8723",
       "today": "22 stars today",
       "language": "Go",
       "url": "https://github.com/hatchet-dev/hatchet"
@@ -68,7 +68,7 @@
     {
       "name": "bytedance/deer-flow",
       "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "stars": "88108",
+      "stars": "88222",
       "today": "403 stars today",
       "language": "Python",
       "url": "https://github.com/bytedance/deer-flow"
@@ -76,7 +76,7 @@
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
       "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "stars": "7287",
+      "stars": "7657",
       "today": "1,777 stars today",
       "language": "Rust",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
@@ -84,7 +84,7 @@
     {
       "name": "OpenBMB/MiniCPM-o",
       "desc": "See, listen, and speak while thinking and acting.",
-      "stars": "27929",
+      "stars": "28009",
       "today": "208 stars today",
       "language": "Python",
       "url": "https://github.com/OpenBMB/MiniCPM-o"
