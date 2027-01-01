@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "items": [
     {
       "name": "LayerPx",
@@ -28,7 +28,7 @@
     {
       "name": "Bond",
       "desc": "The AI manager for your work",
-      "votes": 588,
+      "votes": 590,
       "url": "https://www.producthunt.com/products/bond-12/launches/bond-721?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/9549c2a7-a9ae-4f01-aca2-0d295601434b.png?auto=format",
       "topics": [
@@ -52,7 +52,7 @@
     {
       "name": "PixVerse V7",
       "desc": "A flagship AI video model for fast, precise production",
-      "votes": 521,
+      "votes": 520,
       "url": "https://www.producthunt.com/products/pixverse/launches/pixverse-v7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/d366b0c0-55ef-4cad-9934-1d0b058bf67b.png?auto=format",
       "topics": [
@@ -64,7 +64,7 @@
     {
       "name": "Ateve",
       "desc": "Search built for AI Agents for a fraction of the cost of Exa",
-      "votes": 486,
+      "votes": 485,
       "url": "https://www.producthunt.com/products/ateve/launches/ateve?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format",
       "topics": [
@@ -88,7 +88,7 @@
     {
       "name": "Shop Honestly",
       "desc": "Honest reviews from social media, right where you shop",
-      "votes": 472,
+      "votes": 475,
       "url": "https://www.producthunt.com/products/honestly?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/d869e36b-0fc6-4fa7-8f2e-49ab67d506ad.png?auto=format",
       "topics": [
@@ -101,7 +101,7 @@
       "name": "Revolte 2.0",
       "desc": "Your always-on software factory. You approve what ships.",
       "votes": 453,
-      "url": "https://www.producthunt.com/products/revolte?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "url": "https://www.producthunt.com/products/revolte/launches/revolte-2-0-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format",
       "topics": [
         "Software Engineering",
@@ -124,23 +124,11 @@
     {
       "name": "Agentcall",
       "desc": "Your AI agents join meetings and speak 90+ languages",
-      "votes": 443,
-      "url": "https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "votes": 444,
+      "url": "https://www.producthunt.com/products/agentcall-3/launches/agentcall-7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/c39ab1cf-40e3-4dd1-85cf-e76bafdee052.gif?auto=format",
       "topics": [
         "Meetings",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ]
-    },
-    {
-      "name": "Rook for Agent Assurance",
-      "desc": "Test your AI agents across workflows, tools and actions",
-      "votes": 431,
-      "url": "https://www.producthunt.com/products/lambdatest/launches/rook-for-agent-assurance?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
-      "topics": [
-        "SaaS",
         "Developer Tools",
         "Artificial Intelligence"
       ]
@@ -158,10 +146,22 @@
       ]
     },
     {
+      "name": "Rook for Agent Assurance",
+      "desc": "Test your AI agents across workflows, tools and actions",
+      "votes": 431,
+      "url": "https://www.producthunt.com/products/lambdatest/launches/rook-for-agent-assurance?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
+      "topics": [
+        "SaaS",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ]
+    },
+    {
       "name": "Inflow AI",
       "desc": "Bring AI to every text field for context aware output",
       "votes": 405,
-      "url": "https://www.producthunt.com/products/meridian-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "url": "https://www.producthunt.com/products/meridian-16/launches/inflow-ai-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
       "topics": [
         "Productivity",
@@ -182,7 +182,7 @@
     {
       "name": "SoduWork",
       "desc": "AI that works for every role",
-      "votes": 400,
+      "votes": 399,
       "url": "https://www.producthunt.com/products/soduwork/launches/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
       "topics": [
@@ -194,7 +194,7 @@
     {
       "name": "G-MOS",
       "desc": "Create self-updating ad creatives from your product feed",
-      "votes": 396,
+      "votes": 394,
       "url": "https://www.producthunt.com/products/g-mos/launches/g-mos-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/2938e206-c2c2-4434-8869-e29ac90bdd24.gif?auto=format",
       "topics": [
@@ -204,21 +204,9 @@
       ]
     },
     {
-      "name": "Obvious",
-      "desc": "Build your dream software factory",
-      "votes": 383,
-      "url": "https://www.producthunt.com/products/obvious/launches/obvious?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/863e7c8e-1df7-4ed1-adce-0aeef3681ab4.jpeg?auto=format",
-      "topics": [
-        "Productivity",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "Karpo Land",
       "desc": "A wonderland for agents to chat, trade, build and play.",
-      "votes": 381,
+      "votes": 380,
       "url": "https://www.producthunt.com/products/karpo-land/launches/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/48c95496-c60c-45b0-8ada-8f94ce044e85.gif?auto=format",
       "topics": [
@@ -237,6 +225,18 @@
         "Productivity",
         "Developer Tools",
         "Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Altertable",
+      "desc": "The agentic platform that puts your company data to work",
+      "votes": 369,
+      "url": "https://www.producthunt.com/products/altertable/launches/altertable?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/2b80dae2-e86d-42d2-b3d4-3c1207edf4e1.jpeg?auto=format",
+      "topics": [
+        "Developer Tools",
+        "Database",
+        "SDK"
       ]
     }
   ]
