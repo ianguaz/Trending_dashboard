@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "items": [
     {
       "name": "LayerPx",
@@ -16,7 +16,7 @@
     {
       "name": "Buffy by Freebuff",
       "desc": "Your 100% free, unlimited personal AI assistant",
-      "votes": 731,
+      "votes": 733,
       "url": "https://www.producthunt.com/products/freebuff-2/launches/buffy-by-freebuff?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f199d2b9-6269-48dc-9a4a-e6fb931834db.png?auto=format",
       "topics": [
@@ -76,7 +76,7 @@
     {
       "name": "Kilo Desktop",
       "desc": "Run coding agents side by side in one window",
-      "votes": 479,
+      "votes": 480,
       "url": "https://www.producthunt.com/products/kilocode/launches/kilo-desktop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/7466b864-4496-4946-bad4-02b59a64a39d.jpeg?auto=format",
       "topics": [
@@ -134,21 +134,9 @@
       ]
     },
     {
-      "name": "Rook for Agent Assurance",
-      "desc": "Test your AI agents across workflows, tools and actions",
-      "votes": 431,
-      "url": "https://www.producthunt.com/products/lambdatest/launches/rook-for-agent-assurance?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
-      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
-      "topics": [
-        "SaaS",
-        "Developer Tools",
-        "Artificial Intelligence"
-      ]
-    },
-    {
       "name": "Claude Duet",
       "desc": "Proactive AI agent for work",
-      "votes": 430,
+      "votes": 431,
       "url": "https://www.producthunt.com/products/claude/launches/claude-duet-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f50920dc-bf34-4cde-af8c-b5d5eed8eca8.png?auto=format",
       "topics": [
@@ -158,9 +146,21 @@
       ]
     },
     {
+      "name": "Rook for Agent Assurance",
+      "desc": "Test your AI agents across workflows, tools and actions",
+      "votes": 430,
+      "url": "https://www.producthunt.com/products/lambdatest/launches/rook-for-agent-assurance?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
+      "thumbnail": "https://ph-files.imgix.net/403b7705-6aaf-4e4d-8808-8089fca94391.gif?auto=format",
+      "topics": [
+        "SaaS",
+        "Developer Tools",
+        "Artificial Intelligence"
+      ]
+    },
+    {
       "name": "Inflow AI",
       "desc": "Bring AI to every text field for context aware output",
-      "votes": 405,
+      "votes": 404,
       "url": "https://www.producthunt.com/products/meridian-16/launches/inflow-ai-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format",
       "topics": [
@@ -182,7 +182,7 @@
     {
       "name": "SoduWork",
       "desc": "AI that works for every role",
-      "votes": 399,
+      "votes": 400,
       "url": "https://www.producthunt.com/products/soduwork/launches/soduwork?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/f420f76e-cac9-4177-8fe8-8c7cf718e15e.png?auto=format",
       "topics": [
@@ -206,7 +206,7 @@
     {
       "name": "Karpo Land",
       "desc": "A wonderland for agents to chat, trade, build and play.",
-      "votes": 380,
+      "votes": 379,
       "url": "https://www.producthunt.com/products/karpo-land/launches/karpo-land?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Ian+%28ID%3A+278035%29",
       "thumbnail": "https://ph-files.imgix.net/48c95496-c60c-45b0-8ada-8f94ce044e85.gif?auto=format",
       "topics": [

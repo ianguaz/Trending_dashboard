@@ -1,10 +1,10 @@
 {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "items": [
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
       "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
-      "stars": "10693",
+      "stars": "11212",
       "today": "1,978 stars today",
       "language": "Rust",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
@@ -12,7 +12,7 @@
     {
       "name": "soxoj/maigret",
       "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "stars": "44210",
+      "stars": "44438",
       "today": "832 stars today",
       "language": "Python",
       "url": "https://github.com/soxoj/maigret"
@@ -20,7 +20,7 @@
     {
       "name": "NVIDIA/SkillEvaluator",
       "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "stars": "6296",
+      "stars": "6469",
       "today": "783 stars today",
       "language": "Python",
       "url": "https://github.com/NVIDIA/SkillEvaluator"
@@ -28,7 +28,7 @@
     {
       "name": "firecrawl/firecrawl",
       "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": "229007",
+      "stars": "229263",
       "today": "1,120 stars today",
       "language": "TypeScript",
       "url": "https://github.com/firecrawl/firecrawl"
@@ -36,7 +36,7 @@
     {
       "name": "hatchet-dev/hatchet",
       "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "stars": "9348",
+      "stars": "9421",
       "today": "403 stars today",
       "language": "Go",
       "url": "https://github.com/hatchet-dev/hatchet"
@@ -44,7 +44,7 @@
     {
       "name": "mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": "365769",
+      "stars": "366075",
       "today": "1,518 stars today",
       "language": "Shell",
       "url": "https://github.com/mattpocock/skills"
@@ -52,7 +52,7 @@
     {
       "name": "shinyobjectz/raea",
       "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "stars": "10735",
+      "stars": "11077",
       "today": "616 stars today",
       "language": "TypeScript",
       "url": "https://github.com/shinyobjectz/raea"
@@ -60,7 +60,7 @@
     {
       "name": "LadybirdBrowser/ladybird",
       "desc": "Truly independent web browser",
-      "stars": "73843",
+      "stars": "73924",
       "today": "399 stars today",
       "language": "Rust",
       "url": "https://github.com/LadybirdBrowser/ladybird"
@@ -68,7 +68,7 @@
     {
       "name": "AlexsJones/llmfit",
       "desc": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "stars": "42705",
+      "stars": "42789",
       "today": "385 stars today",
       "language": "Rust",
       "url": "https://github.com/AlexsJones/llmfit"
@@ -76,7 +76,7 @@
     {
       "name": "anefzaoui/misterdownloadmanager",
       "desc": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
-      "stars": "29421",
+      "stars": "29644",
       "today": "383 stars today",
       "language": "Rust",
       "url": "https://github.com/anefzaoui/misterdownloadmanager"
@@ -84,7 +84,7 @@
     {
       "name": "storytold/craft-anything",
       "desc": "Craft Anything: understand how any software works, and craft your own.",
-      "stars": "59057",
+      "stars": "59433",
       "today": "848 stars today",
       "language": "Rust",
       "url": "https://github.com/storytold/craft-anything"
@@ -92,23 +92,23 @@
     {
       "name": "stanfordnlp/dspy",
       "desc": "DSPy: The framework for programming—not prompting—language models",
-      "stars": "40293",
-      "today": "50 stars today",
+      "stars": "40391",
+      "today": "364 stars today",
       "language": "Python",
       "url": "https://github.com/stanfordnlp/dspy"
     },
     {
       "name": "monicahq/monica",
       "desc": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
-      "stars": "26750",
-      "today": "149 stars today",
+      "stars": "26990",
+      "today": "605 stars today",
       "language": "PHP",
       "url": "https://github.com/monicahq/monica"
     },
     {
       "name": "t8y2/motty",
       "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "stars": "7312",
+      "stars": "7408",
       "today": "644 stars today",
       "language": "Go",
       "url": "https://github.com/t8y2/motty"
@@ -116,7 +116,7 @@
     {
       "name": "unslothai/unsloth",
       "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "stars": "86845",
+      "stars": "86961",
       "today": "454 stars today",
       "language": "Python",
       "url": "https://github.com/unslothai/unsloth"
